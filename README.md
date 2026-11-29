@@ -1,283 +1,280 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=PRADIP%20MISHRA&fontSize=48&fontAlignY=40&fontColor=1a1a1a&desc=Full-Stack%20Developer%20%7C%20Nepal&descAlignY=60&descSize=18&descColor=444444&color=0:ffffff,100:f2f2f2&animation=fadeIn" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=333333&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+%7C+Kathmandu%2C+Nepal;Building+AI-powered+products+for+students;React+%7C+Next.js+%7C+TypeScript+%7C+Node.js" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:111111,100:242424&text=PRADIP%20MISHRA&fontSize=52&fontColor=FFFFFF&fontAlignY=45&desc=FULL-STACK%20DEVELOPER%20%20%2F%20%20PRODUCT%20BUILDER&descSize=13&descColor=B8A8FF&descAlignY=72" width="100%" />
 
 <br/>
 
-<a href="mailto:pradipmishra212121@gmail.com"><img src="https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white"/></a> <a href="https://pradips-portfolio.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white"/></a> <a href="https://www.linkedin.com/in/pradip-mishra-aa211b280/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a> <a href="https://www.instagram.com/pradip_m0/"><img src="https://img.shields.io/badge/Instagram-555555?style=flat-square&logo=instagram&logoColor=white"/></a>
+**I build digital products, full-stack applications, and meaningful web experiences.**
+
+Kathmandu, Nepal · BCA Student · Developer & Designer
+
+<br/>
+
+<a href="https://pradip-mishra.com.np/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-FFFFFF?style=for-the-badge&logo=vercel&logoColor=111111"/>
+</a>
+<a href="mailto:work@pradip-mishra.com.np">
+  <img src="https://img.shields.io/badge/EMAIL-FFFFFF?style=for-the-badge&logo=gmail&logoColor=111111"/>
+</a>
+<a href="https://www.linkedin.com/in/pradip-mishra-aa211b280/">
+  <img src="https://img.shields.io/badge/LINKEDIN-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=111111"/>
+</a>
+<a href="https://github.com/pradipmishra1">
+  <img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=111111"/>
+</a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=pradipmishra1&style=flat-square&color=555555&label=PROFILE+VIEWS"/>
-<img src="https://img.shields.io/github/followers/pradipmishra1?style=flat-square&color=333333&logo=github&logoColor=white&label=FOLLOWERS"/>
+<img src="https://komarev.com/ghpvc/?username=pradipmishra1&style=flat-square&color=7655D9&label=PROFILE+VIEWS"/>
 
 </div>
 
-<hr/>
+---
 
-## About Me
+## 01 / ABOUT
 
-```yaml
-name: Pradip Mishra
-location: Kathmandu, Nepal
-education: Bachelor of Computer Applications (BCA)
-role: Full-Stack Developer
-focus: Full-Stack Web Development, AI-Integrated Products
-mission: Build products people actually use.
-```
+I'm Pradip Mishra, a developer and graphic designer from Nepal with an interest in building practical digital products.
 
-* Builds and deploys full-stack products from idea to production
-* Strong focus on **React, Next.js, TypeScript, Node.js, and PostgreSQL**
-* Integrates AI capabilities into real-world applications
-* Interested in product engineering, backend architecture, and UI/UX
-* Building technology focused on opportunities for students in Nepal
+I enjoy working across the development process, from designing interfaces and engineering frontend experiences to building backend systems and integrating AI capabilities.
 
-<hr/>
+My approach is simple: understand the problem, build a thoughtful solution, and make the experience better.
 
-## Currently
-
-<table align="center">
-<tr>
-<th>Shipping</th>
-<th>Learning</th>
-<th>Open To</th>
-</tr>
-
-<tr>
-<td valign="top">
-
-**SECM**
-
-Live platform connecting students with hackathons, coding contests, and creative challenges.
+- Building full-stack applications with React and Next.js.
+- Developing backend systems, APIs, and database architectures.
+- Integrating AI into practical applications.
+- Exploring product engineering and system design.
+- Combining UI/UX design with software development.
 
 <br/>
 
-<a href="https://secmhub.vercel.app">
-<img src="https://img.shields.io/badge/Live-SECM-6D4AFF?style=flat-square&logo=vercel&logoColor=white"/>
+## 02 / CURRENT FOCUS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**BUILDING**
+
+### SECM
+
+Skill Experience and Contest Marketplace.
+
+A platform designed to connect students with hackathons, coding competitions, and creative challenges.
+
+<a href="https://secmhub.vercel.app/">
+<img src="https://img.shields.io/badge/EXPLORE_SECM-7655D9?style=flat-square&logo=vercel&logoColor=white"/>
 </a>
 
 </td>
+<td width="50%" valign="top">
 
-<td valign="top">
+**EXPLORING**
 
-* System Design
-* Backend Architecture
-* TypeScript Ecosystem
-* Next.js
-* Product Engineering
-* AI Integration
+### Engineering & Product
 
-</td>
-
-<td valign="top">
-
-* Full-Stack Developer roles
-* Frontend Developer roles
-* Freelance collaborations
-* Student-focused products
-* Open-source projects
+- Backend architecture
+- System design
+- TypeScript
+- Next.js ecosystem
+- AI integration
+- Scalable applications
 
 </td>
 </tr>
 </table>
 
-<hr/>
+<br/>
 
-## Tech Stack
+## 03 / TECHNICAL STACK
 
-<div align="center">
+Technologies and tools I work with.
 
-### Frontend
+**Frontend Development**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,js,html,css"/>
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css&theme=dark" />
+</p>
 
-<br/><br/>
+**Backend & Database**
 
-### Backend & Database
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,sqlite&theme=dark" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma,sqlite"/>
+**Tools & Design**
 
-<br/><br/>
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,figma,vscode,canva,python&theme=dark" />
+</p>
 
-### Tools & AI
+**AI & Integrations**
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,figma,vscode"/>
-
- 
-
-<img src="https://img.shields.io/badge/Groq%20AI-333333?style=flat-square"/>
-
-</div>
-
-<hr/>
-
-## Featured Work
-
-<table>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### SECM
-
-**Skillset Exposure & Contest Marketplace**
-
-A live platform connecting students, colleges, and organizations through hackathons, coding contests, and creative challenges.
-
-Students can discover opportunities, join individually or in teams, submit their work, and track results.
-
-**Roles**
-
-* Student
-* Organizer
-* Admin
-
-`Next.js` `TypeScript` `Prisma` `PostgreSQL` `Tailwind CSS`
+<p>
+<img src="https://img.shields.io/badge/Groq_AI-111111?style=flat-square&logo=groq&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cloudinary-111111?style=flat-square&logo=cloudinary&logoColor=white"/>
+<img src="https://img.shields.io/badge/Better_Auth-111111?style=flat-square"/>
+<img src="https://img.shields.io/badge/Khalti-111111?style=flat-square"/>
+</p>
 
 <br/>
 
-<a href="https://secmhub.vercel.app">
-<img src="https://img.shields.io/badge/Live%20Project-6D4AFF?style=flat-square&logo=vercel&logoColor=white"/>
+## 04 / SELECTED PROJECTS
+
+Projects I've worked on across product development, web engineering, and design.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01. SECM
+
+**Skill Experience and Contest Marketplace**
+
+A full-stack platform connecting students, organizers, and institutions through competitions and challenges.
+
+**Key functionality**
+- Challenge discovery and participation
+- Individual and team submissions
+- Organizer management
+- Authentication and role-based access
+- AI-powered submission review
+- Payment integration
+
+`Next.js` `TypeScript` `Prisma` `PostgreSQL`
+
+<br/>
+
+<a href="https://secmhub.vercel.app/">
+<img src="https://img.shields.io/badge/VISIT_PROJECT-7655D9?style=flat-square&logo=vercel&logoColor=white"/>
 </a>
 
 </td>
-
 <td width="50%" valign="top">
 
-### NauloRojgar · नौलो रोजगार
+### 02. NauloRojgar
 
-**AI Job Discovery Platform**
+**AI-Assisted Job Discovery**
 
-AI-powered job discovery platform designed to help Nepali students and fresh graduates discover relevant career opportunities.
+A job discovery platform designed to help Nepali students and fresh graduates explore relevant career opportunities.
+
+**Focus**
+- Job discovery
+- Career opportunities
+- AI-assisted experiences
+- Student-focused interface
 
 `Next.js` `Prisma` `PostgreSQL` `Groq AI`
 
 <br/>
 
-<a href="https://naulorojgar.netlify.app">
-<img src="https://img.shields.io/badge/Live-naulorojgar.netlify.app-000000?style=flat-square&logo=vercel&logoColor=white"/>
+<a href="https://naulorojgar.netlify.app/">
+<img src="https://img.shields.io/badge/VISIT_PROJECT-111111?style=flat-square&logo=netlify&logoColor=white"/>
 </a>
 
 </td>
-
 </tr>
 
 <tr>
-
 <td width="50%" valign="top">
 
-### Personal Portfolio
+### 03. Personal Portfolio
 
-**Developer Portfolio**
+**Developer Portfolio & Digital Identity**
 
-Interactive developer portfolio featuring canvas particle effects, 3D tilt cards, animations, and a cinematic loading experience.
+A personal portfolio showcasing my development work, design interests, and selected projects.
 
-`Node.js` `Express` `SQLite` `Canvas/WebGL`
+**Highlights**
+- Multiple visual themes
+- Interactive interface
+- Canvas particle effects
+- Responsive layouts
+- Custom administration experience
+
+`JavaScript` `Node.js` `Express` `SQLite`
 
 <br/>
 
-<a href="https://pradips-portfolio.onrender.com/">
-<img src="https://img.shields.io/badge/Live-Portfolio-000000?style=flat-square&logo=render&logoColor=white"/>
+<a href="https://pradip-mishra.com.np/">
+<img src="https://img.shields.io/badge/VISIT_PORTFOLIO-111111?style=flat-square&logo=vercel&logoColor=white"/>
 </a>
 
 </td>
-
 <td width="50%" valign="top">
 
-### More Builds
+### 04. Other Experiments
 
 **Vexi Content AI**
 
-AI-powered short-form content generation platform.
+AI-powered short-form content generation concept.
 
 <br/>
 
 **Sanjaal Studio**
 
-Modern agency website with responsive desktop and mobile experiences.
+A modern agency website with responsive desktop and mobile experiences.
 
 <br/>
 
 **Nepal Digital Study Hub**
 
-Study resource platform for BCA, BIT, and CSIT students.
+A study resource platform concept for BCA, BIT, and CSIT students.
 
 </td>
-
 </tr>
-
 </table>
 
-<hr/>
+<br/>
 
-## GitHub Analytics
+## 05 / GITHUB ACTIVITY
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=pradipmishra1&show_icons=true&hide_border=true&bg_color=ffffff&title_color=222222&icon_color=555555&text_color=333333"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=pradipmishra1&show_icons=true&hide_border=true&bg_color=0D1117&title_color=B8A8FF&icon_color=B8A8FF&text_color=C9D1D9&ring_color=7655D9" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pradipmishra1&layout=compact&hide_border=true&bg_color=ffffff&title_color=222222&text_color=333333"/>
-
-<br/><br/>
-
-<img width="100%" src="https://streak-stats.demolab.com?user=pradipmishra1&hide_border=true&background=ffffff&ring=333333&fire=555555&currStreakLabel=222222&border=e0e0e0"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pradipmishra1&layout=compact&hide_border=true&bg_color=0D1117&title_color=B8A8FF&text_color=C9D1D9"/>
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pradipmishra1&theme=minimal&bg_color=ffffff&color=333333&line=555555&point=222222&hide_border=true"/>
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=pradipmishra1&theme=flat&no-frame=true&row=1&column=6"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pradipmishra1&bg_color=0D1117&color=B8A8FF&line=7655D9&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
 
 </div>
 
-<hr/>
+<br/>
 
-## 2026 Goals
+## 06 / CURRENT OBJECTIVES
 
-<div align="center">
-
-| Goal                              | Progress |
-| --------------------------------- | :------: |
-| Ship production-ready projects    |    🟢    |
-| Build and launch SECM             |     ✅    |
-| Master the Next.js ecosystem      |    🟢    |
-| Strengthen backend architecture   |    🟢    |
-| Land my first developer role      |    🟡    |
-| Build products used by real users |    🟢    |
-
-</div>
-
-<hr/>
-
-<div align="center">
-
-### *"Great products are built with empathy before code."*
-
-I believe the best software should be **simple, fast, and useful**.
-
-Every project is an opportunity to solve a real problem, improve the experience, and build something people actually want to use.
+- [x] Build and deploy a full-stack marketplace.
+- [x] Develop a personal developer portfolio.
+- [ ] Grow SECM through real users and organizations.
+- [ ] Improve backend architecture and system design.
+- [ ] Contribute to open-source projects.
+- [ ] Secure a professional developer opportunity.
 
 <br/>
 
-## Let's Build Something
+---
 
-If you're working on something meaningful, I'd love to collaborate.
+<div align="center">
 
-**Full-Stack · Frontend · UI/UX · AI Products · Student Platforms · Open Source**
+## LET'S CONNECT
+
+**Have an interesting idea or building something useful?**
+
+I'm open to collaborating on web applications, product development, UI/UX, and AI-powered projects.
 
 <br/>
 
-<a href="mailto:pradipmishra212121@gmail.com">
-<img src="https://img.shields.io/badge/Let's%20Connect-333333?style=flat-square&logo=maildotru&logoColor=white"/>
+<a href="mailto:work@pradip-mishra.com.np">
+<img src="https://img.shields.io/badge/GET_IN_TOUCH-7655D9?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:ffffff,100:f2f2f2"/>
+<sub>Designed & built by Pradip Mishra · Kathmandu, Nepal</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=65&section=footer&color=0:242424,100:111111" width="100%"/>
 
 </div>
