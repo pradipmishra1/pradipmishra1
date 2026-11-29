@@ -1,32 +1,33 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:111111,100:242424&text=PRADIP%20MISHRA&fontSize=52&fontColor=FFFFFF&fontAlignY=45&desc=FULL-STACK%20DEVELOPER%20%20%2F%20%20PRODUCT%20BUILDER&descSize=13&descColor=B8A8FF&descAlignY=72" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:101010,100:252525&text=PRADIP%20MISHRA&fontSize=54&fontColor=FFFFFF&fontAlignY=43&desc=FULL-STACK%20DEVELOPER%20%20%2F%20%20PRODUCT%20BUILDER&descSize=13&descColor=D6A629&descAlignY=70" width="100%" />
 
 <br/>
 
-**I build digital products, full-stack applications, and meaningful web experiences.**
+### Building digital products. Solving real problems.
 
-Kathmandu, Nepal · BCA Student · Developer & Designer
+Full-Stack Developer · Graphic Designer · Kathmandu, Nepal
 
 <br/>
 
+<a href="https://github.com/pradipmishra1">
+<img src="https://img.shields.io/badge/GITHUB-PRO-D6A629?style=for-the-badge&logo=github&logoColor=171717"/>
+</a>
 <a href="https://pradip-mishra.com.np/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-FFFFFF?style=for-the-badge&logo=vercel&logoColor=111111"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-FFFFFF?style=for-the-badge&logo=vercel&logoColor=111111"/>
 </a>
 <a href="mailto:work@pradip-mishra.com.np">
-  <img src="https://img.shields.io/badge/EMAIL-FFFFFF?style=for-the-badge&logo=gmail&logoColor=111111"/>
+<img src="https://img.shields.io/badge/EMAIL-FFFFFF?style=for-the-badge&logo=gmail&logoColor=111111"/>
 </a>
 <a href="https://www.linkedin.com/in/pradip-mishra-aa211b280/">
-  <img src="https://img.shields.io/badge/LINKEDIN-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=111111"/>
-</a>
-<a href="https://github.com/pradipmishra1">
-  <img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=111111"/>
+<img src="https://img.shields.io/badge/LINKEDIN-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=111111"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=pradipmishra1&style=flat-square&color=7655D9&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=pradipmishra1&style=flat-square&color=D6A629&label=PROFILE+VIEWS"/>
+<img src="https://img.shields.io/github/followers/pradipmishra1?style=flat-square&color=7655D9&logo=github&logoColor=white&label=FOLLOWERS"/>
 
 </div>
 
@@ -230,13 +231,13 @@ A study resource platform concept for BCA, BIT, and CSIT students.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=pradipmishra1&show_icons=true&hide_border=true&bg_color=0D1117&title_color=B8A8FF&icon_color=B8A8FF&text_color=C9D1D9&ring_color=7655D9" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=pradipmishra1&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D6A629&icon_color=B8A8FF&text_color=C9D1D9&ring_color=D6A629" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pradipmishra1&layout=compact&hide_border=true&bg_color=0D1117&title_color=B8A8FF&text_color=C9D1D9"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pradipmishra1&layout=compact&hide_border=true&bg_color=0D1117&title_color=D6A629&text_color=C9D1D9"/>
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pradipmishra1&bg_color=0D1117&color=B8A8FF&line=7655D9&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pradipmishra1&bg_color=0D1117&color=D6A629&line=7655D9&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
 
 </div>
 
@@ -266,7 +267,7 @@ I'm open to collaborating on web applications, product development, UI/UX, and A
 <br/>
 
 <a href="mailto:work@pradip-mishra.com.np">
-<img src="https://img.shields.io/badge/GET_IN_TOUCH-7655D9?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/GET_IN_TOUCH-D6A629?style=for-the-badge&logo=gmail&logoColor=171717"/>
 </a>
 
 <br/><br/>
@@ -275,6 +276,6 @@ I'm open to collaborating on web applications, product development, UI/UX, and A
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=65&section=footer&color=0:242424,100:111111" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=65&section=footer&color=0:252525,100:101010" width="100%"/>
 
 </div>
